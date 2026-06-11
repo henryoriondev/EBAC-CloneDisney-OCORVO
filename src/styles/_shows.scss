@@ -1,0 +1,28 @@
+@use 'variaveis' as *;
+
+.attractions {
+  background-color: $corDeFundoSecundaria;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+
+    article {
+      background-color: #181818;
+      padding: 32px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,.08);
+
+      h3 {
+        color: $corDestaque;
+        margin-bottom: 16px;
+      }
+
+      p {
+        color: $corTextoSecundario;
+        line-height: 1.6;
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+@use 'variaveis' as *;
+
+.hero {
+  min-height: 100vh;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.95) 0%,
+      rgba(0, 0, 0, 0.75) 45%,
+      rgba(0, 0, 0, 0.3) 100%
+    ),
+    url("../images/hero-o-corvo.jpg");
+
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 0 5%;
+
+  &__content {
+    max-width: 560px;
+
+    h2 {
+      font-size: 96px;
+      color: $corTexto;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+
+    p {
+      color: $corTextoSecundario;
+      font-size: 20px;
+      line-height: 1.6;
+      margin-bottom: 32px;
+    }
+  }
+}
+
+.button {
+  display: inline-block;
+  background-color: $corDestaque;
+  padding: 14px 32px;
+  border-radius: 4px;
+  color: $corTexto;
+  font-weight: bold;
+  text-transform: uppercase;
+
+  &:hover {
+    background-color: $corDestaqueHover;
+  }
+}

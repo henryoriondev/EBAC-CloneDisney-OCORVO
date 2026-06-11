@@ -1,0 +1,42 @@
+@use 'variaveis' as *;
+
+.watch {
+  background:
+    linear-gradient(rgba(0,0,0,.88), rgba(0,0,0,.88)),
+    url("../images/watch-o-corvo.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  div {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+
+    p {
+      color: $corTextoSecundario;
+      font-size: 20px;
+      line-height: 1.6;
+    }
+  }
+}
+
+.devices {
+  background-color: $corDeFundoSecundaria;
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    list-style: none;
+
+    li {
+      background-color: #181818;
+      padding: 40px 20px;
+      text-align: center;
+      border-radius: 8px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+  }
+}

@@ -1,0 +1,12 @@
+@use 'variaveis' as *;
+
+.footer {
+  padding: 40px 5%;
+  text-align: center;
+  background-color: #000;
+  color: $corTextoSecundario;
+
+  p {
+    margin-bottom: 8px;
+  }
+}

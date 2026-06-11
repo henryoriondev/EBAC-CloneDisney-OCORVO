@@ -1,0 +1,51 @@
+@use 'variaveis' as *;
+
+.plans {
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  &__item {
+    background-color: $corDeFundoSecundaria;
+    padding: 32px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,.08);
+
+    h3 {
+      font-size: 26px;
+      margin-bottom: 16px;
+    }
+
+    p {
+      color: $corTextoSecundario;
+      margin-bottom: 20px;
+    }
+
+    strong {
+      display: block;
+      font-size: 24px;
+      margin-bottom: 24px;
+    }
+
+    button {
+      background-color: $corDestaque;
+      border: none;
+      padding: 12px 28px;
+      color: $corTexto;
+      border-radius: 4px;
+      cursor: pointer;
+
+      &:hover {
+        background-color: $corDestaqueHover;
+      }
+    }
+
+    &--featured {
+      border: 2px solid $corDestaque;
+      transform: scale(1.03);
+    }
+  }
+}
